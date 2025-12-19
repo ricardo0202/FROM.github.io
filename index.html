@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro | Ricardo Maldonado</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="wizard">
+        <header>
+            <h1>Registro por Pasos</h1>
+            <p>Ricardo Maldonado</p>
+        </header>
+
+        <div class="progress">
+            <div class="progress-line" id="progressLine"></div>
+            <span class="step active">1</span>
+            <span class="step">2</span>
+            <span class="step">3</span>
+            <span class="step">4</span>
+        </div>
+
+        <form id="wizardForm">
+            <!-- Paso 1 -->
+            <section class="step-content active">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="text" id="apellido" placeholder="Apellido" required>
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+            </section>
+
+            <!-- Paso 2 -->
+            <section class="step-content">
+                <input type="text" id="calle" placeholder="Calle" required>
+                <input type="text" id="ciudad" placeholder="Ciudad" required>
+                <input type="text" id="codigo" placeholder="Código Postal" required>
+            </section>
+
+            <!-- Paso 3 -->
+            <section class="step-content">
+                <label><input type="checkbox" value="Tecnología"> Tecnología</label>
+                <label><input type="checkbox" value="Música"> Música</label>
+                <label><input type="checkbox" value="Deportes"> Deportes</label>
+                <label><input type="checkbox" value="Viajes"> Viajes</label>
+            </section>
+
+            <!-- Paso 4 -->
+            <section class="step-content">
+                <h3>Confirmación</h3>
+                <div id="resumen"></div>
+                <label>
+                    <input type="checkbox" id="terminos" required>
+                    Acepto los términos
+                </label>
+            </section>
+
+            <div class="buttons">
+                <button type="button" id="prev">Anterior</button>
+                <button type="button" id="next">Siguiente</button>
+                <button type="submit" id="send">Enviar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h2>✅ Registro exitoso</h2>
+        <p>Gracias por registrarte</p>
+        <button onclick="location.reload()">Cerrar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
